@@ -1,0 +1,15 @@
+# Streamlit & Python
+.streamlit/
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Estado local y cargas
+games/
+*.csv
+*.xlsx
+*.zip
+*.docx
+*.pdf
